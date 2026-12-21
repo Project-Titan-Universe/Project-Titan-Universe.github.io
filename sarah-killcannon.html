@@ -358,7 +358,22 @@
                 font-size: 0.68rem;
             }
         }
-    </style>
+    
+/* Phase Three: accessible and consistent navigation */
+header { position: sticky; top: 0; z-index: 1000; }
+nav { flex-wrap: wrap; }
+nav a { color: #d7d8d5; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+footer a { color: #d7d8d5; display: inline-block; padding: 10px 4px; }
+a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
+[id] { scroll-margin-top: 150px; }
+.mobile-primary { display: none !important; }
+@media (max-width: 850px) {
+  .nav-container, .nav { flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-top: 8px; padding-bottom: 4px; }
+  header nav, .nav nav { display: flex; justify-content: center; gap: 0 9px; flex-wrap: wrap; }
+  header nav a { font-size: .72rem; letter-spacing: .07em; }
+  .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
+}
+</style>
 </head>
 
 <body>
@@ -372,6 +387,7 @@
 
         <nav>
             <a href="index.html">Home</a>
+            <a href="start.html">Start Here</a>
             <a href="index.html#books">Books</a>
             <a href="index.html#universe">Universe</a>
             <a href="index.html#characters">Characters</a>

@@ -436,7 +436,28 @@
                 border-right: 0;
             }
         }
-    </style>
+    
+/* Phase Three: accessible and consistent navigation */
+header { position: sticky; top: 0; z-index: 1000; }
+nav { flex-wrap: wrap; }
+nav a { color: #d7d8d5; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+footer a { color: #d7d8d5; display: inline-block; padding: 10px 4px; }
+a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
+[id] { scroll-margin-top: 150px; }
+.mobile-primary { display: none !important; }
+@media (max-width: 850px) {
+  .nav-container, .nav { flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-top: 8px; padding-bottom: 4px; }
+  header nav, .nav nav { display: flex; justify-content: center; gap: 0 9px; flex-wrap: wrap; }
+  header nav a { font-size: .72rem; letter-spacing: .07em; }
+  .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
+}
+a.path-card { display: block; text-decoration: none; color: inherit; transition: border-color .2s; }
+a.path-card:hover, a.path-card:focus-visible { border-color: #e8c88e; }
+.path-cta { color: #e8c88e; margin-top: 16px; font-weight: 700; text-transform: uppercase; font-size: .8rem; letter-spacing: .08em; }
+.next-release { text-align: center; margin-top: 24px; color: #d2d2cc; font-weight: 700; }
+.centered-actions { justify-content: center; }
+@media(max-width:850px){ .hero-inner > :first-child { order: 2; } .hero-inner > .hero-copy { order: 1; } .hero { padding-top: 30px; } }
+</style>
 </head>
 
 <body>
@@ -448,6 +469,8 @@
             <a class="active" href="start.html">Start Here</a>
             <a href="shift.html">SHIFT</a>
             <a href="imogen.html">IMOGEN</a>
+            <a href="altered.html">ALTERED</a>
+            <a href="#music">Music</a>
             <a href="index.html#universe">Universe</a>
         </nav>
     </div>
@@ -463,6 +486,8 @@
             <div class="hero-copy">
                 <div class="eyebrow">New to Project Titan?</div>
                 <h1>Start Here.</h1>
+                <p class="lead"><strong>Three books available now. MEDUSA in development.</strong></p>
+                <a class="button mobile-primary" href="shift-sample.html?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=start_mobile">Read a Free SHIFT Sample</a>
                 <p class="lead"><strong>SHIFT is the beginning of the Project Titan Universe.</strong></p>
                 <p class="lead">Read three spoiler-safe excerpts now—no signup required—then choose your store when you are ready for the full book.</p>
                 <p class="lead">Carter Barnes was supposed to be an ordinary teenager. Then he discovered he could change the density of his own body—and opened the door to buried experiments, extraordinary people, and a world much larger than he ever knew.</p>
@@ -471,7 +496,7 @@
                     <a class="button" href="shift-sample.html?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=start_hero">Read a Free SHIFT Sample</a>
                     <a class="button secondary" href="https://books2read.com/ShiftProjectTitan" target="_blank" rel="noopener noreferrer">Get the Full Book</a>
                     <a class="button secondary" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=project_titan_site&amp;utm_medium=referral&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=start_hero" target="_blank" rel="noopener noreferrer">Read on Readerful</a>
-                    <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+                    <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen to the SHIFT Audiobook</a>
                 </div>
             </div>
         </div>
@@ -497,33 +522,55 @@
             <div class="center-heading">
                 <div class="section-label">Your Reading Path</div>
                 <h2>Begin at the Beginning</h2>
-                <p>The world grows with each story. For a new reader, this is the simplest way in.</p>
+                <p>The world grows with each story. For a new reader, this is the simplest way in: SHIFT → IMOGEN → ALTERED → MEDUSA (in development).</p>
             </div>
 
             <div class="path-grid">
-                <article class="path-card current">
+                <a class="path-card current" href="shift.html">
                     <div class="step">Step One</div>
                     <h3>SHIFT</h3>
                     <div class="series-label">Project Titan • Book One</div>
                     <p>Carter Barnes discovers that being different is only the beginning—and that Project Titan has been shaping lives long before he knew its name.</p>
                     <div class="status">Available Now</div>
-                </article>
+                    <div class="path-cta">Start with SHIFT →</div>
+                </a>
 
-                <article class="path-card">
+                <a class="path-card" href="imogen.html">
                     <div class="step">Step Two</div>
                     <h3>IMOGEN</h3>
                     <div class="series-label">Project Titan • Book Two</div>
                     <p>Sarah Killcannon steps into the center of a world she has spent years living beside as the consequences of Project Titan continue to surface.</p>
                     <div class="status">Available Now</div>
-                </article>
+                    <div class="path-cta">Continue with IMOGEN →</div>
+                </a>
 
-                <article class="path-card next">
+                <a class="path-card next" href="altered.html">
                     <div class="step">Start the Chimera Series</div>
                     <h3>ALTERED</h3>
                     <div class="series-label">Project Titan — Chimera • Book One</div>
                     <p>At nineteen, mechanic Trisha Valdren opens a new branch of the universe—before she was Medusa.</p>
                     <div class="status">Available Now</div>
-                </article>
+                    <div class="path-cta">Enter Chimera →</div>
+                </a>
+            </div>
+            <p class="next-release">MEDUSA — CHIMERA • NEXT BOOK — IN DEVELOPMENT</p>
+        </div>
+    </section>
+
+    <section class="why-section" id="classified-file">
+        <div class="section-inner">
+            <div class="center-heading"><h2>Classified Starter File</h2><p>Want the wider universe first? Get the free Classified Starter File — characters, reading order, and where the songs fit.</p><p>Free ePub or PDF • email required for delivery.</p></div>
+            <div class="button-row centered-actions"><a class="button" href="https://www.prolificworks.com/public/9yVQvRk5?source=discover" target="_blank" rel="noopener noreferrer">Get the Free Starter File</a></div>
+        </div>
+    </section>
+
+    <section class="why-section" id="music">
+        <div class="section-inner">
+            <div class="center-heading"><h2>Explore the Music</h2><p>Every story has a voice. Discover the music of Project Titan Universe — inspired by its characters, conflicts, and the things that make us human.</p></div>
+            <div class="button-row centered-actions">
+                <a class="button" href="https://open.spotify.com/artist/1dLffnkPsh6d4h5Wv7ukjc" target="_blank" rel="noopener noreferrer">Explore on Spotify</a>
+                <a class="button secondary" href="https://music.apple.com/us/artist/project-titan-universe/6836303699" target="_blank" rel="noopener noreferrer">Explore on Apple Music</a>
+                <a class="button secondary" href="https://open.spotify.com/album/1gVWFU43Sr5O77KT4RWc6T" target="_blank" rel="noopener noreferrer">Hear “Adapt to the Broken”</a>
             </div>
         </div>
     </section>
@@ -538,7 +585,7 @@
                 <h3>What is the Project Titan Universe?</h3>
                 <p>Project Titan Universe is a connected science-fiction world by Justin Nead. Extraordinary abilities, secret experiments and their consequences unfold through different characters and storylines.</p>
                 <h3>Where should I start reading?</h3>
-                <p>Start with <a href="shift.html">SHIFT: Project Titan Book One</a>, which follows Carter Barnes. Then read <a href="imogen.html">IMOGEN: Project Titan Book Two</a>, centered on Sarah Killcannon. <a href="altered.html">ALTERED</a> begins the Chimera storyline and is available in Kindle, paperback and hardcover, and with Kindle Unlimited.</p>
+                <p>Start with <a href="shift.html">SHIFT: Project Titan Book One</a>, which follows Carter Barnes. Then read <a href="imogen.html">IMOGEN: Project Titan Book Two</a>, centered on Sarah Killcannon. <a href="altered.html">ALTERED</a> begins the Chimera storyline and is available now. MEDUSA continues the Chimera storyline and is in development.</p>
                 <h3>Does IMOGEN continue Carter's story?</h3>
                 <p>IMOGEN takes place in the same connected universe, but Sarah Killcannon is its main character. Project Titan follows multiple people instead of making every novel about one hero.</p>
                 <h3>What makes SHIFT different from a typical superhero origin?</h3>
@@ -548,12 +595,12 @@
         </div>
     </section>
 
-    <section class="stay-section" id="classified-file">
+    <section class="stay-section" id="read-shift">
         <div class="stay-inner">
             <div class="stay-intro">
                 <div class="section-label">Start Reading Now</div>
                 <h2>Read SHIFT Free</h2>
-                <p>Read three authentic, spoiler-safe excerpts from SHIFT immediately. No signup required. If the story grabs you, choose your store for the full book and continue with IMOGEN.</p>
+                <p>Read three authentic, spoiler-safe excerpts from SHIFT immediately. No signup required. If the story grabs you, the full book, Readerful edition, and SHIFT audiobook are one click away.</p>
             </div>
 
 
@@ -561,7 +608,7 @@
                 <a class="button" href="shift-sample.html?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=starter_file_section">Read a Free SHIFT Sample</a>
                 <a class="button secondary" href="https://books2read.com/ShiftProjectTitan" target="_blank" rel="noopener noreferrer">Get the Full Book</a>
                 <a class="button secondary" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=project_titan_site&amp;utm_medium=referral&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=start_reading_path" target="_blank" rel="noopener noreferrer">Read on Readerful</a>
-                    <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+                    <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen to the SHIFT Audiobook</a>
                 <a class="button secondary" href="index.html">Explore the Universe</a>
             </div>
         </div>

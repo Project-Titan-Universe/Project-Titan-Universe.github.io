@@ -25,6 +25,22 @@ header{border-bottom:1px solid rgba(255,255,255,.1);background:#050607}.nav{max-
 .samples{max-width:900px;margin:auto;padding:20px 5% 80px}.sample{padding:38px 0;border-top:1px solid rgba(255,255,255,.12)}.sample h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:.2em 0}.hook{font-size:1.14rem;color:#78cfff;font-weight:700}.excerpt{margin-top:24px;padding:26px;border-left:3px solid #78cfff;background:rgba(255,255,255,.035);color:#e6eee9}.excerpt p{margin:0 0 1em}.excerpt p:last-child{margin-bottom:0}.source{font-size:.82rem;color:#93a39c;text-transform:uppercase;letter-spacing:.08em}
 .next{margin-top:52px;padding:36px;border:1px solid rgba(255,255,255,.14);background:#090b0c}.next h2{margin-top:0}footer{text-align:center;padding:30px 5%;border-top:1px solid rgba(255,255,255,.1);color:#819087;font-size:.8rem}
 @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:45px}.hero img{max-width:300px;margin:auto}}
+
+/* Phase Three: accessible and consistent navigation */
+header { position: sticky; top: 0; z-index: 1000; }
+nav { flex-wrap: wrap; }
+nav a { color: #d7d8d5; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+footer a { color: #d7d8d5; display: inline-block; padding: 10px 4px; }
+a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
+[id] { scroll-margin-top: 150px; }
+.mobile-primary { display: none !important; }
+@media (max-width: 850px) {
+  .nav-container, .nav { flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-top: 8px; padding-bottom: 4px; }
+  header nav, .nav nav { display: flex; justify-content: center; gap: 0 9px; flex-wrap: wrap; }
+  header nav a { font-size: .72rem; letter-spacing: .07em; }
+  .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
+}
+@media(max-width:760px){.hero > img {order:2;} .hero > div {order:1;} .hero {padding-top:30px;}}
 </style></head>
 <body><header><div class="nav"><a class="brand" href="index.html">Project Titan Universe</a><nav><a href="start.html">Start Here</a><a href="shift.html">SHIFT</a><a href="imogen.html">IMOGEN</a></nav></div></header>
 <main>

@@ -361,7 +361,23 @@
                 padding-top: 40px;
             }
         }
-    </style>
+    
+/* Phase Three: accessible and consistent navigation */
+header { position: sticky; top: 0; z-index: 1000; }
+nav { flex-wrap: wrap; }
+nav a { color: #d7d8d5; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+footer a { color: #d7d8d5; display: inline-block; padding: 10px 4px; }
+a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
+[id] { scroll-margin-top: 150px; }
+.mobile-primary { display: none !important; }
+@media (max-width: 850px) {
+  .nav-container, .nav { flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-top: 8px; padding-bottom: 4px; }
+  header nav, .nav nav { display: flex; justify-content: center; gap: 0 9px; flex-wrap: wrap; }
+  header nav a { font-size: .72rem; letter-spacing: .07em; }
+  .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
+}
+@media(max-width:750px){.book-hero > :first-child { order: 2; } .book-hero > :last-child { order: 1; } .book-page{padding-top:30px;} }
+</style>
 </head>
 
 <body>
@@ -372,6 +388,7 @@
 
         <nav>
             <a href="index.html">Home</a>
+            <a href="start.html">Start Here</a>
             <a href="index.html#books">Books</a>
             <a href="index.html#universe">Universe</a>
             <a href="index.html#characters">Characters</a>
@@ -397,6 +414,7 @@
             <p class="series-label">Project Titan • Book One</p>
 
             <h1>SHIFT</h1>
+            <a class="button mobile-primary" href="shift-sample.html?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=shift_mobile">Read a Free SHIFT Sample</a>
 
             <p class="author">Justin Nead</p>
 
@@ -454,14 +472,14 @@
 
                 <a
                     class="button secondary"
-                    href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=Website&utm_medium=referral&utm_campaign=shift-project-titan-book-1"
+                    href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=Website&amp;utm_medium=referral&amp;utm_campaign=shift-project-titan-book-1"
                     target="_blank"
                     rel="noopener noreferrer"
                 >
                     Read on Readerful
                 </a>
 
-                <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+                <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen to the SHIFT Audiobook</a>
 
                 <a class="button secondary" href="index.html#books">
                     Back to Books

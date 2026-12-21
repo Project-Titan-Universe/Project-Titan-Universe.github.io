@@ -19,12 +19,12 @@
     >
 
     <title>ALTERED | Project Titan Universe</title>
-    <meta name="description" content="Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now in Kindle, paperback and hardcover, and with Kindle Unlimited.">
+    <meta name="description" content="Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now. See purchase options and check Amazon for current editions.">
     <link rel="canonical" href="https://project-titan-universe.github.io/altered.html">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="ALTERED | Project Titan Universe">
-    <meta property="og:description" content="Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now in Kindle, paperback and hardcover, and with Kindle Unlimited.">
+    <meta property="og:description" content="Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now. See purchase options and check Amazon for current editions.">
     <meta property="og:url" content="https://project-titan-universe.github.io/altered.html">
     <meta property="og:image" content="https://static.metricool.com/planner/202612/7140347-file-5875117429751528431.jpeg">
     <meta property="og:image:width" content="1600">
@@ -33,7 +33,7 @@
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="ALTERED | Project Titan Universe">
-    <meta name="twitter:description" content="Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now in Kindle, paperback and hardcover, and with Kindle Unlimited.">
+    <meta name="twitter:description" content="Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now. See purchase options and check Amazon for current editions.">
     <meta name="twitter:image" content="https://static.metricool.com/planner/202612/7140347-file-5875117429751528431.jpeg">
     <meta name="twitter:image:alt" content="ALTERED by Justin Nead">
 
@@ -50,7 +50,7 @@
           },
           "url": "https://project-titan-universe.github.io/altered.html",
           "image": "https://static.metricool.com/planner/202612/7140347-file-5875117429751528431.jpeg",
-          "description": "Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now in Kindle, paperback and hardcover, and with Kindle Unlimited.",
+          "description": "Character-driven adult science fiction about survival, identity, and the cost of a second chance. ALTERED by Justin Nead is available now. See purchase options and check Amazon for current editions.",
           "creativeWorkStatus": "Published",
           "datePublished": "2026-12-09",
           "genre": ["Science Fiction", "Speculative Fiction"],
@@ -407,7 +407,23 @@
 
         }
 
-    </style>
+    
+/* Phase Three: accessible and consistent navigation */
+header { position: sticky; top: 0; z-index: 1000; }
+nav { flex-wrap: wrap; }
+nav a { color: #d7d8d5; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+footer a { color: #d7d8d5; display: inline-block; padding: 10px 4px; }
+a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
+[id] { scroll-margin-top: 150px; }
+.mobile-primary { display: none !important; }
+@media (max-width: 850px) {
+  .nav-container, .nav { flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-top: 8px; padding-bottom: 4px; }
+  header nav, .nav nav { display: flex; justify-content: center; gap: 0 9px; flex-wrap: wrap; }
+  header nav a { font-size: .72rem; letter-spacing: .07em; }
+  .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
+}
+@media(max-width:850px){.book-inner > :first-child { order: 2; } .book-inner > :last-child { order: 1; } .book-hero{padding-top:30px;} }
+</style>
 
 </head>
 
@@ -427,6 +443,7 @@
         <nav>
 
             <a href="index.html">Home</a>
+            <a href="start.html">Start Here</a>
 
             <a href="index.html#books">
                 Books
@@ -481,6 +498,7 @@
                 <h1>
                     ALTERED
                 </h1>
+                <a class="button mobile-primary" href="#purchase-options">See Editions and Buy</a>
 
                 <div class="author">
                     Justin Nead
@@ -534,17 +552,18 @@
                         Available Now
                     </div>
                     <p class="description" style="margin-top: 14px; font-size: 0.95rem;">
-                        Available in Kindle, paperback and hardcover. Read with Kindle Unlimited.
+                        Check Amazon for current editions and Kindle Unlimited availability.
                     </p>
 
                 </div>
 
-                <div class="description"><strong>US edition pricing</strong><p>Kindle — $4.99<br>Paperback — $17.99<br>Hardcover — $27.99</p><p>Prices and availability may vary by marketplace.</p></div>
+                
 
-                <div class="actions">
+                <div class="actions" id="purchase-options">
 
-                    <a class="button" href="https://www.amazon.com/dp/B0HTKCLYX6" target="_blank" rel="noopener noreferrer">Buy Kindle on Amazon</a>
-                    <a class="button secondary" href="https://www.amazon.com/dp/B0HTM99TGR" target="_blank" rel="noopener noreferrer">Buy Paperback on Amazon</a>
+                    <a class="button" href="https://www.amazon.com/dp/B0HTKCLYX6" target="_blank" rel="noopener noreferrer">View Amazon Listing</a>
+                    <a class="button secondary" href="https://www.amazon.com/dp/B0HTM99TGR" target="_blank" rel="noopener noreferrer">View Alternate Amazon Listing</a>
+                    <a class="button secondary" href="https://project-titan-universe.kit.com/d07c16b8ae" target="_blank" rel="noopener noreferrer">Read Chapter One Free — Email Signup</a>
                     <a
                         class="button secondary"
                         href="trisha-valdren.html"

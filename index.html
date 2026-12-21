@@ -758,7 +758,23 @@
                 padding: 30px 22px;
             }
         }
-    </style>
+    
+/* Phase Three: accessible and consistent navigation */
+header { position: sticky; top: 0; z-index: 1000; }
+nav { flex-wrap: wrap; }
+nav a { color: #d7d8d5; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+footer a { color: #d7d8d5; display: inline-block; padding: 10px 4px; }
+a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
+[id] { scroll-margin-top: 150px; }
+.mobile-primary { display: none !important; }
+@media (max-width: 850px) {
+  .nav-container, .nav { flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-top: 8px; padding-bottom: 4px; }
+  header nav, .nav nav { display: flex; justify-content: center; gap: 0 9px; flex-wrap: wrap; }
+  header nav a { font-size: .72rem; letter-spacing: .07em; }
+  .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
+}
+@media(max-width:800px){.hero {padding-top:45px;} }
+</style>
 </head>
 
 <body>
@@ -770,6 +786,7 @@
             <a href="start.html">Start Here</a>
             <a href="#series">Series</a>
             <a href="#books">Books</a>
+            <a href="start.html#music">Music</a>
             <a href="#universe">Universe</a>
             <a href="#characters">Characters</a>
             <a href="#about">About</a>
@@ -862,8 +879,8 @@
                         <p class="book-description">Carter Barnes was supposed to be an ordinary teenager. Then he discovered he could change the density of his own body—and opened the door to something much larger.</p>
                         <div class="book-actions">
                             <a class="button" href="https://books2read.com/ShiftProjectTitan" target="_blank" rel="noopener noreferrer">Choose Your Store</a>
-                            <a class="button secondary" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=Website&utm_medium=referral&utm_campaign=shift-project-titan-book-1" target="_blank" rel="noopener noreferrer">Read on Readerful</a>
-                            <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+                            <a class="button secondary" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=Website&amp;utm_medium=referral&amp;utm_campaign=shift-project-titan-book-1" target="_blank" rel="noopener noreferrer">Read on Readerful</a>
+                            <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen to the SHIFT Audiobook</a>
                             <a class="button secondary" href="shift.html">Learn More</a>
                         </div>
                     </div>
@@ -889,11 +906,11 @@
                 <h3>ALTERED</h3>
                 <div class="subtitle">Project Titan — Chimera • Book One</div>
                 <p>Character-driven adult science fiction about a young mechanic, impossible choices, and the cost of a second chance.</p>
-                <p>Available in Kindle ($4.99), paperback ($17.99) and hardcover ($27.99), and with Kindle Unlimited. Prices shown are US list prices.</p>
+                <p>Available now. See the book page for purchase options and check Amazon for current editions, prices and Kindle Unlimited availability.</p>
                 <p>Join the Project Titan Universe reader newsletter and confirm your email to receive the free Chapter One PDF. The sample contains strong language.</p>
                 <div class="book-actions">
                     <a class="button" href="altered.html">See Editions and Buy</a>
-                    <a class="button secondary" href="https://project-titan-universe.kit.com/d07c16b8ae?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=altered_chapter_one&amp;utm_content=home_book" target="_blank" rel="noopener noreferrer">Read Chapter One Free</a>
+                    <a class="button secondary" href="https://project-titan-universe.kit.com/d07c16b8ae?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=altered_chapter_one&amp;utm_content=home_book" target="_blank" rel="noopener noreferrer">Read Chapter One Free — Email Signup</a>
                     <a class="button secondary" href="altered.html">Learn More</a>
                 </div>
             </div>
@@ -934,7 +951,7 @@
             <h2>Justin Nead</h2>
             <p>Justin Nead is the creator and author of the Project Titan Universe, a growing shared world built around extraordinary people, hidden histories, difficult choices, and stories whose consequences reach far beyond a single book.</p>
             <p>Project Titan brings together superhero fiction, grounded science fiction, thriller elements, and the supernatural within one connected universe.</p>
-            <p>SHIFT and IMOGEN are available now, with more stories from the Project Titan Universe on the way.</p>
+            <p>SHIFT, IMOGEN and ALTERED are available now, with MEDUSA in development.</p>
         </div>
     </section>
 
@@ -947,7 +964,7 @@
             <div class="news-grid">
                 <div class="news-card">
                     <div class="subtitle">December 2, 2026 • Pre-order News</div>
-                    <h3>ALTERED Kindle Pre-orders Are Open</h3>
+                    <h3>ALTERED Kindle Pre-orders Opened</h3>
                     <p>Kindle pre-orders opened December 2 ahead of the December 9 release of ALTERED, the first book in Project Titan — Chimera.</p>
                     <div class="book-actions">
                         <a class="button secondary" href="altered.html">Explore ALTERED</a>
@@ -960,8 +977,8 @@
                     <p>SHIFT is now easier to find across multiple reading and listening options. Readers can choose a retailer through Books2Read, read through Readerful, or listen on Spotify.</p>
                     <div class="book-actions">
                         <a class="button secondary" href="https://books2read.com/ShiftProjectTitan" target="_blank" rel="noopener noreferrer">Choose Your Store</a>
-                        <a class="button secondary" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=Website&utm_medium=referral&utm_campaign=shift-project-titan-book-1" target="_blank" rel="noopener noreferrer">Read on Readerful</a>
-                        <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+                        <a class="button secondary" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=Website&amp;utm_medium=referral&amp;utm_campaign=shift-project-titan-book-1" target="_blank" rel="noopener noreferrer">Read on Readerful</a>
+                        <a class="button secondary" href="https://open.spotify.com/show/6HpmwmdoqiZsAxXcwXYJpl" target="_blank" rel="noopener noreferrer">Listen to the SHIFT Audiobook</a>
                     </div>
                 </div>
 
@@ -986,7 +1003,7 @@
                 <div class="news-card">
                     <div class="subtitle">September 16, 2026 • Site Update</div>
                     <h3>Official Website Now Live</h3>
-                    <p>The Project Titan Universe now has an official home for books, characters, universe information, and future releases. SHIFT and IMOGEN are available now, with ALTERED currently in development as the next Project Titan story.</p>
+                    <p>The Project Titan Universe now has an official home for books, characters, universe information, and future releases. At the time of this announcement, SHIFT and IMOGEN were available and ALTERED was in development.</p>
                 </div>
 
                 <div class="news-card">

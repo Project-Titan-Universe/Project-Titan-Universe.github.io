@@ -774,23 +774,36 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
   .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
 }
 @media(max-width:800px){.hero {padding-top:45px;} }
+
+/* Phase Five: shared reader navigation and safe anchors */
+header .nav-container, header .nav {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px;}
+header nav, header .nav nav {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:0 14px;}
+header nav a, header .nav nav a {min-height:44px; padding:0 8px; color:#e2e2dd; font-size:.76rem; letter-spacing:.07em;}
+header nav a[aria-current="page"] {color:#e8c88e;}
+main :is(p,li) a:not(.button) {color:#e4c58e; text-decoration:underline; text-underline-offset:3px;}
+main :is(p,li) a:not(.button):visited {color:#d8b4d9;}
+.ptu-footer-links {display:flex; justify-content:center; flex-wrap:wrap; gap:0 14px; margin:10px auto 0;}
+.ptu-footer-links a {display:inline-flex; align-items:center; min-height:44px; padding:0 8px; color:#d7d8d5;}
+[id] {scroll-margin-top:120px;}
+@media(max-width:1050px){header {position:relative; top:auto;} [id]{scroll-margin-top:16px;}}
+@media(max-width:850px){header .nav-container,header .nav {flex-direction:column; align-items:center; gap:2px; padding:8px 4% 4px;} header nav,header .nav nav {gap:0 2px;} header nav a,header .nav nav a {padding:0 8px; font-size:.72rem;} .mobile-primary{max-width:100%;}}
+
+.hero {min-height:0; padding:50px 5% 64px;}
+.emblem {width:min(245px,66vw); margin-bottom:16px;}
+@media(max-width:850px){.hero{padding:30px 5% 42px;} .emblem{width:min(155px,44vw);} .hero-buttons{margin-top:18px;}}
 </style>
 </head>
 
 <body>
 <header>
     <div class="nav-container">
-        <a class="site-name" href="#">Project Titan Universe</a>
-        <nav>
-            <a href="#">Home</a>
+        <a class="site-name" href="index.html">Project Titan Universe</a>
+        <nav aria-label="Main navigation">
             <a href="start.html">Start Here</a>
-            <a href="#series">Series</a>
-            <a href="#books">Books</a>
+            <a href="index.html#books">Books</a>
+            <a href="index.html#series">Series</a>
+            <a href="index.html#characters">Characters</a>
             <a href="start.html#music">Music</a>
-            <a href="#universe">Universe</a>
-            <a href="#characters">Characters</a>
-            <a href="#about">About</a>
-            <a href="#news">News</a>
         </nav>
     </div>
 </header>
@@ -1050,7 +1063,7 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
     </section>
 </main>
 
-<footer>
+<footer id="site-footer">
     <div class="footer-name">Project Titan Universe</div>
     <div class="copyright">&copy; 2026 Justin Nead. All rights reserved.</div>
     <div class="footer-contact">Author Contact: <a href="mailto:projecttitanuniverse@gmail.com">projecttitanuniverse@gmail.com</a></div>
@@ -1067,6 +1080,6 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
         &nbsp;•&nbsp;
         <a href="https://www.youtube.com/@ProjectTitanUniverse" target="_blank" rel="noopener noreferrer">YouTube</a>
     </div>
-</footer>
+<div class="ptu-footer-links"><a href="index.html#universe">Universe</a><a href="index.html#about">About</a><a href="index.html#news">News</a><a href="index.html#site-footer">Contact &amp; Socials</a></div></footer>
 </body>
 </html>

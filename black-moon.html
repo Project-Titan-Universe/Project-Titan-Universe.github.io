@@ -377,6 +377,23 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
   header nav a { font-size: .72rem; letter-spacing: .07em; }
   .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
 }
+
+/* Phase Five: shared reader navigation and safe anchors */
+header .nav-container, header .nav {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px;}
+header nav, header .nav nav {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:0 14px;}
+header nav a, header .nav nav a {min-height:44px; padding:0 8px; color:#e2e2dd; font-size:.76rem; letter-spacing:.07em;}
+header nav a[aria-current="page"] {color:#e8c88e;}
+main :is(p,li) a:not(.button) {color:#e4c58e; text-decoration:underline; text-underline-offset:3px;}
+main :is(p,li) a:not(.button):visited {color:#d8b4d9;}
+.ptu-footer-links {display:flex; justify-content:center; flex-wrap:wrap; gap:0 14px; margin:10px auto 0;}
+.ptu-footer-links a {display:inline-flex; align-items:center; min-height:44px; padding:0 8px; color:#d7d8d5;}
+[id] {scroll-margin-top:120px;}
+@media(max-width:1050px){header {position:relative; top:auto;} [id]{scroll-margin-top:16px;}}
+@media(max-width:850px){header .nav-container,header .nav {flex-direction:column; align-items:center; gap:2px; padding:8px 4% 4px;} header nav,header .nav nav {gap:0 2px;} header nav a,header .nav nav a {padding:0 8px; font-size:.72rem;} .mobile-primary{max-width:100%;}}
+
+.status {display:block; border:0; padding:0;}
+.ptu-hero-cta {display:inline-flex; margin:18px auto 0; min-height:44px;align-items:center;}
+@media(max-width:850px){.hero-inner{display:flex;flex-direction:column;align-items:center;} .hero-art{order:5; margin-top:24px;}}
 </style>
 </head>
 
@@ -384,15 +401,12 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
 <header>
     <div class="nav-container">
         <a class="site-name" href="index.html">Project Titan Universe</a>
-        <nav>
-            <a href="index.html">Home</a>
+        <nav aria-label="Main navigation">
             <a href="start.html">Start Here</a>
-            <a href="#inside">Inside Black Moon</a>
             <a href="index.html#books">Books</a>
-            <a href="index.html#universe">Universe</a>
+            <a href="index.html#series">Series</a>
             <a href="index.html#characters">Characters</a>
-            <a href="index.html#about">About</a>
-            <a href="index.html#news">News</a>
+            <a href="start.html#music">Music</a>
         </nav>
     </div>
 </header>
@@ -409,6 +423,7 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
             <div class="tagline">Science Doesn't Explain Everything.</div>
             <p class="hero-copy">Titans aren't the only extraordinary things in this world. Some secrets were never created in a laboratory. Some have been here far longer than anyone realizes.</p>
             <div class="status">Series in Development</div>
+            <a class="button ptu-hero-cta" href="#inside">Explore Black Moon</a>
         </div>
     </section>
 
@@ -472,6 +487,6 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
 
 <footer>
     <div class="footer-inner">© 2026 Justin Nead • Project Titan Universe</div>
-</footer>
+<div class="ptu-footer-links"><a href="index.html#universe">Universe</a><a href="index.html#about">About</a><a href="index.html#news">News</a><a href="index.html#site-footer">Contact &amp; Socials</a></div></footer>
 </body>
 </html>

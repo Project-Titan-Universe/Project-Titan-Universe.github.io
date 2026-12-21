@@ -41,8 +41,27 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
   .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
 }
 @media(max-width:760px){.hero > img {order:2;} .hero > div {order:1;} .hero {padding-top:30px;}}
+
+/* Phase Five: shared reader navigation and safe anchors */
+header .nav-container, header .nav {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px;}
+header nav, header .nav nav {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:0 14px;}
+header nav a, header .nav nav a {min-height:44px; padding:0 8px; color:#e2e2dd; font-size:.76rem; letter-spacing:.07em;}
+header nav a[aria-current="page"] {color:#e8c88e;}
+main :is(p,li) a:not(.button) {color:#e4c58e; text-decoration:underline; text-underline-offset:3px;}
+main :is(p,li) a:not(.button):visited {color:#d8b4d9;}
+.ptu-footer-links {display:flex; justify-content:center; flex-wrap:wrap; gap:0 14px; margin:10px auto 0;}
+.ptu-footer-links a {display:inline-flex; align-items:center; min-height:44px; padding:0 8px; color:#d7d8d5;}
+[id] {scroll-margin-top:120px;}
+@media(max-width:1050px){header {position:relative; top:auto;} [id]{scroll-margin-top:16px;}}
+@media(max-width:850px){header .nav-container,header .nav {flex-direction:column; align-items:center; gap:2px; padding:8px 4% 4px;} header nav,header .nav nav {gap:0 2px;} header nav a,header .nav nav a {padding:0 8px; font-size:.72rem;} .mobile-primary{max-width:100%;}}
 </style></head>
-<body><header><div class="nav"><a class="brand" href="index.html">Project Titan Universe</a><nav><a href="start.html">Start Here</a><a href="shift.html">SHIFT</a><a href="imogen.html">IMOGEN</a></nav></div></header>
+<body><header><div class="nav"><a class="brand" href="index.html">Project Titan Universe</a><nav aria-label="Main navigation">
+            <a href="start.html">Start Here</a>
+            <a href="index.html#books">Books</a>
+            <a href="index.html#series">Series</a>
+            <a href="index.html#characters">Characters</a>
+            <a href="start.html#music">Music</a>
+        </nav></div></header>
 <main>
 <section class="hero"><img src="media/covers/shift-cover-20261216.jpg" alt="SHIFT by Justin Nead"><div><div class="eyebrow">Project Titan • Book One</div><h1>Read SHIFT</h1><p class="lead"><strong>The punch should have landed. It didn’t.</strong></p><p class="lead">Carter Barnes wants an ordinary senior year. One hallway confrontation makes ordinary impossible.</p><p class="note">Three authentic, spoiler-safe excerpts from the published manuscript. No signup required.</p><div class="buttons"><a class="button" data-cta="books2read_top" href="https://books2read.com/ShiftProjectTitan" target="_blank" rel="noopener noreferrer">Get the Full Book</a><a class="button secondary" data-cta="readerful_top" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=project_titan_site&amp;utm_medium=referral&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=sample_top" target="_blank" rel="noopener noreferrer">Read on Readerful</a><a class="button secondary" data-cta="amazon_top" href="https://www.amazon.com/dp/B0H5TDK855" target="_blank" rel="noopener noreferrer">Amazon</a></div></div></section>
 <section class="samples">
@@ -61,4 +80,4 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
 <p>I glared at him. “Interesting!? What do you mean interesting?”</p>
 <p>Miles kept staring at the ceiling. “Interesting. Issac passed right through you, and you brushed my hand and broke three bones in my hand.” He turned his head with a knowing grin. “Look, we can figure this out. Just keep acting like it never happened, and I’ll come up with a plan to figure out what’s going on.”</p></div><p class="source">From SHIFT, Chapter 1 • © 2026 Justin Nead</p></article>
 <section class="next"><div class="eyebrow">Continue the reading path</div><h2>Start with SHIFT. Continue with IMOGEN.</h2><p>Read the full first story, then follow Sarah Killcannon into Project Titan Book Two. The Start Here page gives you the simplest spoiler-safe reading path through the universe.</p><div class="buttons"><a class="button" data-cta="books2read_bottom" href="https://books2read.com/ShiftProjectTitan" target="_blank" rel="noopener noreferrer">Get SHIFT</a><a class="button secondary" data-cta="readerful_bottom" href="https://readerful.com/story/shift-project-titan-book-1-J1wSXVH7?utm_source=project_titan_site&amp;utm_medium=referral&amp;utm_campaign=shift_conversion_sprint&amp;utm_content=sample_bottom" target="_blank" rel="noopener noreferrer">Read on Readerful</a><a class="button secondary" data-cta="imogen_next" href="imogen.html">IMOGEN Next</a><a class="button secondary" data-cta="start_here" href="start.html">Start Here</a></div></section>
-</section></main><footer>© 2026 Justin Nead • Project Titan Universe</footer></body></html>
+</section></main><footer>© 2026 Justin Nead • Project Titan Universe<div class="ptu-footer-links"><a href="index.html#universe">Universe</a><a href="index.html#about">About</a><a href="index.html#news">News</a><a href="index.html#site-footer">Contact &amp; Socials</a></div></footer></body></html>

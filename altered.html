@@ -423,6 +423,21 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
   .mobile-primary { display: inline-flex !important; justify-content: center; align-items: center; margin: 16px 0; min-height: 44px; }
 }
 @media(max-width:850px){.book-inner > :first-child { order: 2; } .book-inner > :last-child { order: 1; } .book-hero{padding-top:30px;} }
+
+/* Phase Five: shared reader navigation and safe anchors */
+header .nav-container, header .nav {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px;}
+header nav, header .nav nav {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:0 14px;}
+header nav a, header .nav nav a {min-height:44px; padding:0 8px; color:#e2e2dd; font-size:.76rem; letter-spacing:.07em;}
+header nav a[aria-current="page"] {color:#e8c88e;}
+main :is(p,li) a:not(.button) {color:#e4c58e; text-decoration:underline; text-underline-offset:3px;}
+main :is(p,li) a:not(.button):visited {color:#d8b4d9;}
+.ptu-footer-links {display:flex; justify-content:center; flex-wrap:wrap; gap:0 14px; margin:10px auto 0;}
+.ptu-footer-links a {display:inline-flex; align-items:center; min-height:44px; padding:0 8px; color:#d7d8d5;}
+[id] {scroll-margin-top:120px;}
+@media(max-width:1050px){header {position:relative; top:auto;} [id]{scroll-margin-top:16px;}}
+@media(max-width:850px){header .nav-container,header .nav {flex-direction:column; align-items:center; gap:2px; padding:8px 4% 4px;} header nav,header .nav nav {gap:0 2px;} header nav a,header .nav nav a {padding:0 8px; font-size:.72rem;} .mobile-primary{max-width:100%;}}
+
+.early-primary{display:inline-flex;align-items:center;min-height:44px;margin:12px 0;}
 </style>
 
 </head>
@@ -440,31 +455,12 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
             Project Titan Universe
         </a>
 
-        <nav>
-
-            <a href="index.html">Home</a>
+        <nav aria-label="Main navigation">
             <a href="start.html">Start Here</a>
-
-            <a href="index.html#books">
-                Books
-            </a>
-
-            <a href="index.html#universe">
-                Universe
-            </a>
-
-            <a href="index.html#characters">
-                Characters
-            </a>
-
-            <a href="index.html#about">
-                About
-            </a>
-
-            <a href="index.html#news">
-                News
-            </a>
-
+            <a href="index.html#books">Books</a>
+            <a href="index.html#series">Series</a>
+            <a href="index.html#characters">Characters</a>
+            <a href="start.html#music">Music</a>
         </nav>
 
     </div>
@@ -498,7 +494,7 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
                 <h1>
                     ALTERED
                 </h1>
-                <a class="button mobile-primary" href="#purchase-options">See Editions and Buy</a>
+                <a class="button early-primary" href="#purchase-options">See Editions and Buy</a>
 
                 <div class="author">
                     Justin Nead
@@ -625,7 +621,7 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
             <h2>More than a story</h2>
             <p>Ten percent of author royalties from the Chimera series will support St. Jude Children’s Research Hospital through an independent author commitment, not a sponsorship or endorsement.</p>
             <h2>Adapt to the Broken</h2>
-            <p>The original Project Titan Universe single inspired by Trisha Valdren’s fight to survive is out now. <a class="button secondary" href="https://open.spotify.com/album/1gVWFU43Sr5O77KT4RWc6T" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></p>
+            <p>The original Project Titan Universe single inspired by Trisha Valdren’s fight to survive is out now. <a class="button secondary" href="https://open.spotify.com/album/1gVWFU43Sr5O77KT4RWc6T" target="_blank" rel="noopener noreferrer">Listen on Spotify (Explicit)</a></p>
             <div class="back-link">
 
                 <a href="index.html#books">
@@ -649,7 +645,7 @@ a:focus-visible { outline: 2px solid #e8c88e; outline-offset: 4px; }
 
     </div>
 
-</footer>
+<div class="ptu-footer-links"><a href="index.html#universe">Universe</a><a href="index.html#about">About</a><a href="index.html#news">News</a><a href="index.html#site-footer">Contact &amp; Socials</a></div></footer>
 
 
 </body>
